@@ -20,13 +20,16 @@ Triumphs:
 * Camera class. Makes my camera, lights, and shadow rendering all much easier for me to work with.
 
 Failures:
-* LOTS of little problems. A lot of the issues I struggled with wound up being some tiny issue that I completely overlooked in debugging.
-* Lighting effects particles. Not a major thing, but once I met the requirements a day before assessment I wasn't comfortable making potentially large changes 
+* LOTS of little problems. A lot of the issues I struggled with wound up being some tiny issue that I completely overlooked in debugging. Need to work on that.
 
 Tools: 
-* 
-* 
+* Visual Studio 2015
+* Nvidia Nsight
+* SourceTree
+* GitHub / Git
 
 Future options:
-* 
-* 
+* Component system for geometry, textures, ect.
+* File manager of some sort? If loading an asset fails then log the error and use a fallback asset that is clearly an error.
+* Make it easier to enable/disable specific rendering processes on specific objects. Disable shadows, lighting, textures, ect.
+* Post-Processing
